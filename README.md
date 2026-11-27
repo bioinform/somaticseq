@@ -39,7 +39,7 @@ The following are some of the use cases for these resources:
   [DeepSomatic by Park J. _et al_. Nat Biotechnol 2025](https://doi.org/10.1038/s41587-025-02839-x).
 - Use the bam files and high-confidence call set to benchmark a workflow, e.g.,
   [Benchmarking NVIDIA Clara Parabricks Somatic Variant Calling Pipeline on AWS](https://aws.amazon.com/blogs/hpc/benchmarking-nvidia-clara-parabricks-somatic-variant-calling-pipeline-on-aws/),
-  [NVIDIA Docs Hub](https://docs.nvidia.com/clara/parabricks/how-tos/somaticcalling.html),
+  [NVIDIA Docs Hub](https://docs.nvidia.com/clara/latest/Tutorials/How-Tos/SomaticCalling.html),
   [nf-core/sarek](https://doi.org/10.1093/nargab/lqae031), etc.
 
 #### Click for [more details of the SEQC2's somatic mutation project](docs/seqc2.md).
