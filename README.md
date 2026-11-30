@@ -40,7 +40,7 @@ The following are some of the use cases for these resources:
 - Use the bam files and high-confidence call set to benchmark a workflow, e.g.,
   [Benchmarking NVIDIA Clara Parabricks Somatic Variant Calling Pipeline on AWS](https://aws.amazon.com/blogs/hpc/benchmarking-nvidia-clara-parabricks-somatic-variant-calling-pipeline-on-aws/),
   [NVIDIA Docs Hub](https://docs.nvidia.com/clara/latest/Tutorials/How-Tos/SomaticCalling.html),
-  [nf-core/sarek](https://doi.org/10.1093/nargab/lqae031), etc.
+  [nf-core/sarek](https://doi.org/10.1093/nargab/lqae031), [DNAnexus](https://academy.dnanexus.com/public-datasets-on-the-dnanexus-platform/validation-ready-accelerator/seqc2-somatic-mutation-reference-call-set), etc.
 
 #### Click for [more details of the SEQC2's somatic mutation project](docs/seqc2.md).
 
